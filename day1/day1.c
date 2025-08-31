@@ -19,6 +19,7 @@ int main(int argc, char *argv[]) {
   }
   printf("Part 1 - %d\n", total_first);
   printf("Part 2 - %d\n", total_second);
+  fclose(ptr);
   return EXIT_SUCCESS;
 }
 
